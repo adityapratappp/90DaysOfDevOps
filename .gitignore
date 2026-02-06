@@ -41,4 +41,7 @@ crash.log
 coverage/
 
 #ingore example
-90DaysOfDevops/2025/newtworking/solution/ignore.txt
+2025/newtworking/solution/ignore.txt
+
+#ignore example 2
+2025/newtworking/solution/ignore2.txt
