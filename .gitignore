@@ -39,3 +39,6 @@ crash.log
 .cache/
 .pytest_cache/
 coverage/
+
+#ingore example
+90DaysOfDevops/2025/newtworking/solution/ignore.txt
